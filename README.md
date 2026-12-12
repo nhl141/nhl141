@@ -4,7 +4,9 @@
 <p>
   <ul>
     <li><a href="https://github.com/WATonomous/pioneer_humanoid">Motor control systems</a></li>
+    <li>Helmet slapper robotic system</li>
   </ul>
+  
 </p>
 
 
