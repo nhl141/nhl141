@@ -3,7 +3,7 @@
 <h3>🔭I'm currently working on:</h3>
 <p>
   <ul>
-    <li><a href="https://github.com/WATonomous/pioneer_humanoid">Motor control systems</a></li>
+    <li><a href="https://github.com/WATonomous/pioneer_humanoid">Humanoid motor control and interfacing systems</a></li>
     <li>Helmet slapper robotic system</li>
   </ul>
   
